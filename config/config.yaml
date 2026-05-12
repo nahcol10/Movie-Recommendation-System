@@ -1,0 +1,96 @@
+project:
+  name: movie-recommender
+  version: "1.0.0"
+
+paths:
+  data_dir: data
+  main_data_csv: data/main_data.csv
+  movies_csv: data/movies.csv
+  reviews_txt: data/reviews.txt
+  models_dir: models
+  plots_dir: plots
+  logs_dir: logs
+
+data:
+  reviews_sep: "\t"
+  reviews_columns: [label, text]
+  movies_selected_features:
+    - genres
+    - keywords
+    - tagline
+    - cast
+    - director
+  main_data_combine_columns:
+    - actor_1_name
+    - actor_2_name
+    - actor_3_name
+    - director_name
+    - genres
+  text_lowercase: true
+  strip_accents: ascii
+  stopwords: english
+
+split:
+  test_size: 0.2
+  random_state: 42
+
+models:
+  sentiment:
+    vectorizer:
+      use_idf: true
+      lowercase: true
+      strip_accents: ascii
+      stop_words: english
+    classifiers:
+      logistic_regression:
+        estimator: sklearn.linear_model.LogisticRegression
+        params:
+          max_iter: 1000
+          random_state: 42
+      multinomial_nb:
+        estimator: sklearn.naive_bayes.MultinomialNB
+        params:
+          alpha: 1.0
+      random_forest:
+        estimator: sklearn.ensemble.RandomForestClassifier
+        params:
+          n_estimators: 100
+          random_state: 42
+      svc:
+        estimator: sklearn.svm.SVC
+        params:
+          kernel: linear
+          random_state: 42
+    tuning:
+      best_of: accuracy
+      param_grids:
+        logistic_regression:
+          C: [0.01, 0.1, 1.0, 10.0]
+          max_iter: [500, 1000]
+          solver: ["liblinear", "lbfgs"]
+        multinomial_nb:
+          alpha: [0.1, 0.5, 1.0, 2.0]
+          fit_prior: [true, false]
+
+  recommender:
+    vectorizer:
+      use_idf: true
+      lowercase: true
+      strip_accents: ascii
+    top_n: 10
+    close_match_cutoff: 0.6
+
+metrics:
+  sentiment:
+    - accuracy
+    - precision
+    - recall
+    - f1
+
+output:
+  sentiment_model: models/sentiment_model.joblib
+  sentiment_vectorizer: models/sentiment_vectorizer.joblib
+  recommender_model: models/recommender_model.joblib
+  recommender_vectorizer: models/recommender_vectorizer.joblib
+  feature_names: models/feature_names.json
+  metrics_csv: models/metrics.csv

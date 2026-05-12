@@ -1,0 +1,110 @@
+2026-05-12 06:40:14,261 | movie_recommender.data | INFO | Loaded reviews: 6918 rows, 2 cols
+2026-05-12 06:40:14,263 | movie_recommender.data | INFO | clean_reviews: (6918, 2) -> (6918, 2)
+2026-05-12 06:40:14,298 | movie_recommender.data | INFO | encode_text: matrix shape (6918, 2131) (fit=True)
+2026-05-12 06:40:14,301 | movie_recommender.data | INFO | split_data: train=5534, test=1384
+2026-05-12 06:40:14,393 | movie_recommender.train | INFO | Trained logistic_regression: {'accuracy': '0.9841', 'precision': '0.9824', 'recall': '0.9899', 'f1': '0.9861'}
+2026-05-12 06:40:14,402 | movie_recommender.train | INFO | Trained multinomial_nb: {'accuracy': '0.9812', 'precision': '0.9739', 'recall': '0.9937', 'f1': '0.9837'}
+2026-05-12 06:40:15,732 | movie_recommender.train | INFO | Trained random_forest: {'accuracy': '0.9884', 'precision': '0.9849', 'recall': '0.9949', 'f1': '0.9899'}
+2026-05-12 06:40:16,126 | movie_recommender.train | INFO | Trained svc: {'accuracy': '0.9892', 'precision': '0.9886', 'recall': '0.9924', 'f1': '0.9905'}
+2026-05-12 06:40:16,130 | movie_recommender.train | INFO | Best model: model    svc
+model    svc
+Name: 3, dtype: object (accuracy=0.9892)
+2026-05-12 06:40:55,940 | movie_recommender.data | INFO | Loaded reviews: 6918 rows, 2 cols
+2026-05-12 06:40:55,942 | movie_recommender.data | INFO | clean_reviews: (6918, 2) -> (6918, 2)
+2026-05-12 06:40:55,981 | movie_recommender.data | INFO | encode_text: matrix shape (6918, 2131) (fit=True)
+2026-05-12 06:40:55,984 | movie_recommender.data | INFO | split_data: train=5534, test=1384
+2026-05-12 06:40:56,073 | movie_recommender.train | INFO | Trained logistic_regression: {'accuracy': '0.9841', 'precision': '0.9824', 'recall': '0.9899', 'f1': '0.9861'}
+2026-05-12 06:40:56,082 | movie_recommender.train | INFO | Trained multinomial_nb: {'accuracy': '0.9812', 'precision': '0.9739', 'recall': '0.9937', 'f1': '0.9837'}
+2026-05-12 06:40:57,106 | movie_recommender.train | INFO | Trained random_forest: {'accuracy': '0.9884', 'precision': '0.9849', 'recall': '0.9949', 'f1': '0.9899'}
+2026-05-12 06:40:57,476 | movie_recommender.train | INFO | Trained svc: {'accuracy': '0.9892', 'precision': '0.9886', 'recall': '0.9924', 'f1': '0.9905'}
+2026-05-12 06:40:57,480 | movie_recommender.train | INFO | Best model: model    svc
+model    svc
+Name: 3, dtype: object (accuracy=0.9892)
+2026-05-12 06:41:33,202 | movie_recommender.data | INFO | Loaded reviews: 6918 rows, 2 cols
+2026-05-12 06:41:33,204 | movie_recommender.data | INFO | clean_reviews: (6918, 2) -> (6918, 2)
+2026-05-12 06:41:33,238 | movie_recommender.data | INFO | encode_text: matrix shape (6918, 2131) (fit=True)
+2026-05-12 06:41:33,241 | movie_recommender.data | INFO | split_data: train=5534, test=1384
+2026-05-12 06:41:33,331 | movie_recommender.train | INFO | Trained logistic_regression: {'accuracy': '0.9841', 'precision': '0.9824', 'recall': '0.9899', 'f1': '0.9861'}
+2026-05-12 06:41:33,339 | movie_recommender.train | INFO | Trained multinomial_nb: {'accuracy': '0.9812', 'precision': '0.9739', 'recall': '0.9937', 'f1': '0.9837'}
+2026-05-12 06:41:34,361 | movie_recommender.train | INFO | Trained random_forest: {'accuracy': '0.9884', 'precision': '0.9849', 'recall': '0.9949', 'f1': '0.9899'}
+2026-05-12 06:41:34,730 | movie_recommender.train | INFO | Trained svc: {'accuracy': '0.9892', 'precision': '0.9886', 'recall': '0.9924', 'f1': '0.9905'}
+2026-05-12 06:41:34,732 | movie_recommender.train | INFO | Best model: svc (accuracy=0.9892)
+2026-05-12 06:41:34,734 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_model.joblib
+2026-05-12 06:41:34,772 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_vectorizer.joblib
+2026-05-12 06:41:34,772 | movie_recommender.train | INFO | Saved sentiment pipeline: model=models/sentiment_model.joblib, vectorizer=models/sentiment_vectorizer.joblib
+2026-05-12 06:41:34,774 | movie_recommender.utils | INFO | Saved metrics CSV -> models/metrics.csv
+2026-05-12 06:41:35,025 | movie_recommender.data | INFO | Loaded movies data: 4803 rows, 24 cols
+2026-05-12 06:41:35,028 | movie_recommender.data | INFO | clean_movies_data: (4803, 24) -> (4803, 24)
+2026-05-12 06:41:35,062 | movie_recommender.data | INFO | engineer_movies_combined: created 'combined' from ['genres', 'keywords', 'tagline', 'cast', 'director']
+2026-05-12 06:41:35,145 | movie_recommender.data | INFO | encode_text: matrix shape (4803, 17328) (fit=True)
+2026-05-12 06:41:35,983 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_vectorizer.joblib
+2026-05-12 06:41:36,080 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_model.joblib
+2026-05-12 06:41:36,080 | movie_recommender.train | INFO | Saved recommender pipeline: vectorizer=models/recommender_vectorizer.joblib, similarity=models/recommender_model.joblib
+2026-05-12 06:41:36,082 | movie_recommender.utils | INFO | Saved JSON -> models/feature_names.json
+2026-05-12 06:41:36,084 | __main__ | INFO | Training complete.
+2026-05-12 06:43:40,116 | movie_recommender.data | INFO | Loaded reviews: 6918 rows, 2 cols
+2026-05-12 06:43:40,118 | movie_recommender.data | INFO | clean_reviews: (6918, 2) -> (6918, 2)
+2026-05-12 06:43:40,149 | movie_recommender.data | INFO | encode_text: matrix shape (6918, 1920) (fit=True)
+2026-05-12 06:43:40,153 | movie_recommender.data | INFO | split_data: train=5534, test=1384
+2026-05-12 06:43:40,245 | movie_recommender.train | INFO | Trained logistic_regression: {'accuracy': '0.9877', 'precision': '0.9874', 'recall': '0.9911', 'f1': '0.9892'}
+2026-05-12 06:43:40,254 | movie_recommender.train | INFO | Trained multinomial_nb: {'accuracy': '0.9870', 'precision': '0.9801', 'recall': '0.9975', 'f1': '0.9887'}
+2026-05-12 06:43:41,175 | movie_recommender.train | INFO | Trained random_forest: {'accuracy': '0.9899', 'precision': '0.9862', 'recall': '0.9962', 'f1': '0.9912'}
+2026-05-12 06:43:41,430 | movie_recommender.train | INFO | Trained svc: {'accuracy': '0.9928', 'precision': '0.9899', 'recall': '0.9975', 'f1': '0.9937'}
+2026-05-12 06:43:41,432 | movie_recommender.train | INFO | Best model: svc (accuracy=0.9928)
+2026-05-12 06:43:41,433 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_model.joblib
+2026-05-12 06:43:41,471 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_vectorizer.joblib
+2026-05-12 06:43:41,471 | movie_recommender.train | INFO | Saved sentiment pipeline: model=models/sentiment_model.joblib, vectorizer=models/sentiment_vectorizer.joblib
+2026-05-12 06:43:41,473 | movie_recommender.utils | INFO | Saved metrics CSV -> models/metrics.csv
+2026-05-12 06:43:41,717 | movie_recommender.data | INFO | Loaded movies data: 4803 rows, 24 cols
+2026-05-12 06:43:41,720 | movie_recommender.data | INFO | clean_movies_data: (4803, 24) -> (4803, 24)
+2026-05-12 06:43:41,753 | movie_recommender.data | INFO | engineer_movies_combined: created 'combined' from ['genres', 'keywords', 'tagline', 'cast', 'director']
+2026-05-12 06:43:41,836 | movie_recommender.data | INFO | encode_text: matrix shape (4803, 17328) (fit=True)
+2026-05-12 06:43:42,177 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_vectorizer.joblib
+2026-05-12 06:43:42,265 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_model.joblib
+2026-05-12 06:43:42,266 | movie_recommender.train | INFO | Saved recommender pipeline: vectorizer=models/recommender_vectorizer.joblib, similarity=models/recommender_model.joblib
+2026-05-12 06:43:42,267 | movie_recommender.utils | INFO | Saved JSON -> models/feature_names.json
+2026-05-12 06:43:42,270 | __main__ | INFO | Training complete.
+2026-05-12 07:35:33,707 | movie_recommender.data | INFO | Loaded reviews: 6918 rows, 2 cols
+2026-05-12 07:35:33,709 | movie_recommender.data | INFO | clean_reviews: (6918, 2) -> (6918, 2)
+2026-05-12 07:35:33,742 | movie_recommender.data | INFO | encode_text: matrix shape (6918, 1920) (fit=True)
+2026-05-12 07:35:33,745 | movie_recommender.data | INFO | split_data: train=5534, test=1384
+2026-05-12 07:35:33,837 | movie_recommender.train | INFO | Trained logistic_regression: {'accuracy': '0.9877', 'precision': '0.9874', 'recall': '0.9911', 'f1': '0.9892'}
+2026-05-12 07:35:33,845 | movie_recommender.train | INFO | Trained multinomial_nb: {'accuracy': '0.9870', 'precision': '0.9801', 'recall': '0.9975', 'f1': '0.9887'}
+2026-05-12 07:35:34,781 | movie_recommender.train | INFO | Trained random_forest: {'accuracy': '0.9899', 'precision': '0.9862', 'recall': '0.9962', 'f1': '0.9912'}
+2026-05-12 07:35:35,033 | movie_recommender.train | INFO | Trained svc: {'accuracy': '0.9928', 'precision': '0.9899', 'recall': '0.9975', 'f1': '0.9937'}
+2026-05-12 07:35:35,035 | movie_recommender.train | INFO | Best model: svc (accuracy=0.9928)
+2026-05-12 07:35:35,036 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_model.joblib
+2026-05-12 07:35:35,073 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_vectorizer.joblib
+2026-05-12 07:35:35,073 | movie_recommender.train | INFO | Saved sentiment pipeline: model=models/sentiment_model.joblib, vectorizer=models/sentiment_vectorizer.joblib
+2026-05-12 07:35:35,076 | movie_recommender.utils | INFO | Saved metrics CSV -> models/metrics.csv
+2026-05-12 07:35:35,327 | movie_recommender.data | INFO | Loaded movies data: 4803 rows, 24 cols
+2026-05-12 07:35:35,330 | movie_recommender.data | INFO | clean_movies_data: (4803, 24) -> (4803, 24)
+2026-05-12 07:35:35,364 | movie_recommender.data | INFO | engineer_movies_combined: created 'combined' from ['genres', 'keywords', 'tagline', 'cast', 'director']
+2026-05-12 07:35:35,448 | movie_recommender.data | INFO | encode_text: matrix shape (4803, 17328) (fit=True)
+2026-05-12 07:35:36,266 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_vectorizer.joblib
+2026-05-12 07:35:36,399 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_model.joblib
+2026-05-12 07:35:36,399 | movie_recommender.train | INFO | Saved recommender pipeline: vectorizer=models/recommender_vectorizer.joblib, similarity=models/recommender_model.joblib
+2026-05-12 07:35:36,401 | movie_recommender.utils | INFO | Saved JSON -> models/feature_names.json
+2026-05-12 07:35:36,404 | __main__ | INFO | Training complete.
+2026-05-12 13:33:42,962 | movie_recommender.data | INFO | Loaded reviews: 6918 rows, 2 cols
+2026-05-12 13:33:42,964 | movie_recommender.data | INFO | clean_reviews: (6918, 2) -> (6918, 2)
+2026-05-12 13:33:42,995 | movie_recommender.data | INFO | encode_text: matrix shape (6918, 1920) (fit=True)
+2026-05-12 13:33:42,997 | movie_recommender.data | INFO | split_data: train=5534, test=1384
+2026-05-12 13:33:43,025 | movie_recommender.train | INFO | Trained logistic_regression: {'accuracy': '0.9877', 'precision': '0.9874', 'recall': '0.9911', 'f1': '0.9892'}
+2026-05-12 13:33:43,031 | movie_recommender.train | INFO | Trained multinomial_nb: {'accuracy': '0.9870', 'precision': '0.9801', 'recall': '0.9975', 'f1': '0.9887'}
+2026-05-12 13:33:43,701 | movie_recommender.train | INFO | Trained random_forest: {'accuracy': '0.9899', 'precision': '0.9862', 'recall': '0.9962', 'f1': '0.9912'}
+2026-05-12 13:33:43,855 | movie_recommender.train | INFO | Trained svc: {'accuracy': '0.9928', 'precision': '0.9899', 'recall': '0.9975', 'f1': '0.9937'}
+2026-05-12 13:33:43,856 | movie_recommender.train | INFO | Best model: svc (accuracy=0.9928)
+2026-05-12 13:33:43,858 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_model.joblib
+2026-05-12 13:33:43,863 | movie_recommender.utils | INFO | Saved joblib -> models/sentiment_vectorizer.joblib
+2026-05-12 13:33:43,863 | movie_recommender.train | INFO | Saved sentiment pipeline: model=models/sentiment_model.joblib, vectorizer=models/sentiment_vectorizer.joblib
+2026-05-12 13:33:43,864 | movie_recommender.utils | INFO | Saved metrics CSV -> models/metrics.csv
+2026-05-12 13:33:44,012 | movie_recommender.data | INFO | Loaded movies data: 4803 rows, 24 cols
+2026-05-12 13:33:44,014 | movie_recommender.data | INFO | clean_movies_data: (4803, 24) -> (4803, 24)
+2026-05-12 13:33:44,110 | movie_recommender.data | INFO | engineer_movies_combined: created 'combined' from ['genres', 'keywords', 'tagline', 'cast', 'director']
+2026-05-12 13:33:44,176 | movie_recommender.data | INFO | encode_text: matrix shape (4803, 17328) (fit=True)
+2026-05-12 13:33:44,394 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_vectorizer.joblib
+2026-05-12 13:33:44,621 | movie_recommender.utils | INFO | Saved joblib -> models/recommender_model.joblib
+2026-05-12 13:33:44,621 | movie_recommender.train | INFO | Saved recommender pipeline: vectorizer=models/recommender_vectorizer.joblib, similarity=models/recommender_model.joblib
+2026-05-12 13:33:44,624 | movie_recommender.utils | INFO | Saved JSON -> models/feature_names.json
+2026-05-12 13:33:44,634 | __main__ | INFO | Training complete.
